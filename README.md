@@ -28,21 +28,30 @@
   <img src="https://skillicons.dev/icons?i=nextjs&theme=dark" width="48" height="48" alt="Next.js">
   <img src="https://skillicons.dev/icons?i=tailwind&theme=dark" width="48" height="48" alt="Tailwind CSS">
   <img src="https://skillicons.dev/icons?i=nodejs&theme=dark" width="48" height="48" alt="Node.js">
+  <img src="https://skillicons.dev/icons?i=dotnet&theme=dark" width="48" height="48" alt=".NET">
+  <img src="https://skillicons.dev/icons?i=vite&theme=dark" width="48" height="48" alt="Vite">
+  <img src="./assets/icons/hono.svg" width="48" height="48" alt="Hono">
 </p>
 
 ### 🧰 ツール
 
 <p>
   <img src="https://skillicons.dev/icons?i=windows&theme=dark" width="48" height="48" alt="Windows">
+  <img src="https://skillicons.dev/icons?i=apple&theme=dark" width="48" height="48" alt="macOS">
   <img src="https://skillicons.dev/icons?i=git&theme=dark" width="48" height="48" alt="Git">
   <img src="https://skillicons.dev/icons?i=github&theme=dark" width="48" height="48" alt="GitHub">
   <img src="https://skillicons.dev/icons?i=githubactions&theme=dark" width="48" height="48" alt="GitHub Actions">
+  <img src="https://skillicons.dev/icons?i=vitest&theme=dark" width="48" height="48" alt="Vitest">
   <img src="https://skillicons.dev/icons?i=figma&theme=dark" width="48" height="48" alt="Figma">
   <img src="https://skillicons.dev/icons?i=supabase&theme=dark" width="48" height="48" alt="Supabase">
   <img src="https://skillicons.dev/icons?i=firebase&theme=dark" width="48" height="48" alt="Firebase">
   <img src="https://skillicons.dev/icons?i=vercel&theme=dark" width="48" height="48" alt="Vercel">
   <img src="https://skillicons.dev/icons?i=cloudflare&theme=dark" width="48" height="48" alt="Cloudflare">
+  <img src="https://skillicons.dev/icons?i=workers&theme=dark" width="48" height="48" alt="Cloudflare Workers">
   <img src="https://skillicons.dev/icons?i=postgres&theme=dark" width="48" height="48" alt="PostgreSQL">
+  <img src="./assets/icons/neon.svg" width="48" height="48" alt="Neon">
+  <img src="./assets/icons/better-auth.svg" width="48" height="48" alt="Better Auth">
+  <img src="./assets/icons/resend.svg" width="48" height="48" alt="Resend">
   <img src="https://skillicons.dev/icons?i=androidstudio&theme=dark" width="48" height="48" alt="Android Studio">
   <img src="./assets/icons/claude.svg" width="48" height="48" alt="Claude">
   <img src="./assets/icons/claude-code.svg" width="48" height="48" alt="Claude Code">
